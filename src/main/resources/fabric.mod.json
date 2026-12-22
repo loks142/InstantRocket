@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "instantrocket",
+  "version": "${version}",
+  "name": "Instant Rocket",
+  "environment": "client",
+  "entrypoints": { "client": ["instantrocket.InstantRocket"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
